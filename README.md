@@ -11,7 +11,7 @@ Fermi surface of the anisotropic single-band tight-binding model in the first Br
 
 ## Band theory
 
-The Fermi surface is the set $\lbrace \mathbf{k} : E(\mathbf{k}) = \mu(n) \rbrace$, computed for a simple cubic lattice with lattice parameter $a$ and a single orbital per atom, whose electrons hop between neighbouring atoms with transfer integrals $t_x = t_y$ and a weaker $t_z = 0.4 t_x$ between layers, with energies in units of $t_x$. The equations follow from Singleton, *Band Theory and Electronic Properties of Solids*.
+The Fermi surface is the set $\lbrace \mathbf{k} : E(\mathbf{k}) = \mu(n) \rbrace$, for a simple cubic lattice with lattice parameter $a$, one orbital per atom, and transfer integrals $t_x = t_y$ and a weaker $t_z = 0.4 t_x$ between layers. Energies are in units of $t_x$; the equations follow Singleton, *Band Theory and Electronic Properties of Solids*.
 
 The band at wavevector $\mathbf{k}$ is
 
@@ -19,25 +19,25 @@ The band at wavevector $\mathbf{k}$ is
 E(\mathbf{k}) = -2t_x \cos(k_x a) - 2t_y \cos(k_y a) - 2t_z \cos(k_z a) \qquad (1)
 ```
 
-Near the minimum $E_0$, $\cos(k_i a) \approx 1 - \tfrac{1}{2}(k_i a)^2$, so (1) becomes $E \approx E_0 + \sum_i t_i a^2 k_i^2$. Matching each term to a free electron (the Sommerfeld model), $E = \hbar^2 k_i^2 / 2m_i$, gives the effective masses and the density-of-states mass $m^*$
+Near the minimum $E_0$, (1) is quadratic, $E \approx E_0 + \sum_i t_i a^2 k_i^2$. Matching each term to a free electron, $E = \hbar^2 k_i^2 / 2m_i$, gives the effective masses and the density-of-states mass $m^*$
 
 ```math
 m_i = \frac{\hbar^2}{2 t_i a^2}, \qquad m^* = (m_x m_y m_z)^{1/3} \qquad (2)
 ```
 
-Born–von Karman boundary conditions allow evenly spaced wavevectors $\mathbf{k}$ in the Brillouin zone, each an electron state with energy $E(\mathbf{k})$ from (1). Counting these states per unit energy gives the density of states $g(E)$, per unit cell per spin. Near $E_0$ the band is a free-electron band with mass $m^*$, so this count must approach the free-electron result
+Counting the Born–von Karman states $\mathbf{k}$ per unit energy gives the density of states $g(E)$ per unit cell per spin. Near $E_0$ it must approach the free-electron result for mass $m^*$
 
 ```math
 g(E) = \frac{a^3}{4\pi^2}\left(\frac{2m^*}{\hbar^2}\right)^{3/2}(E - E_0)^{1/2} \qquad (3)
 ```
 
-Electrons fill the lowest states first, each occupied with probability $f(E) = 1/(e^{(E - \mu)/k_B T} + 1)$. The number of electrons per unit cell $n$ is set by the atoms, and the level $\mu$ they fill up to follows from
+With $n$ electrons per unit cell and $k_BT = 0.01 t_x$, the chemical potential $\mu$ follows from Fermi–Dirac filling
 
 ```math
 n = 2\int \frac{g(E)}{e^{(E - \mu)/k_B T} + 1}\, dE \qquad (4)
 ```
 
-Solving (4) for $\mu$ at each $n$, with $k_BT = 0.01 t_x$, the Fermi surface is $E(\mathbf{k}) = \mu$, on which electrons move with group velocity (the real-space motion of the electron), $\mathbf{v}$:
+Electrons on the Fermi surface move with group velocity
 
 ```math
 \mathbf{v} = \frac{1}{\hbar}\nabla_{\mathbf{k}} E \qquad (5)
