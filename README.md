@@ -1,4 +1,4 @@
-# fermi-surfaces-mlx
+# fermi-surface
 
 Tracks the Fermi surface of an anisotropic tight-binding band as filling changes. Counts every Bloch state on an Apple GPU with MLX and checks against theory.
 
@@ -13,8 +13,8 @@ Coloured by group velocity. Topology changes at $n = 0.139$, $0.700$, $1.300$ an
 Needs an Apple silicon Mac and Python 3.12+.
 
 ```bash
-git clone https://github.com/kv2304/fermi-surfaces-mlx.git
-cd fermi-surfaces-mlx
+git clone https://github.com/kv2304/fermi-surface.git
+cd fermi-surface
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
